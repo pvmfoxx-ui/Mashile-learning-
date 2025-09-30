@@ -15,6 +15,7 @@ def age_category(age):
         return 3
 
 
+
 data['Age_category'] = data['Age'].apply(age_category)
 
 # Задание 1
